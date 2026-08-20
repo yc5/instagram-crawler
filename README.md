@@ -1,5 +1,9 @@
+
+
 # instagram-crawler
 Fetch Instagram follower and following list without using Instagram API.
+
+Some scripts require a valid `SESSION_ID`.
 
 ## Following List
 query_hash ```d04b0a864b4b54837c0d870b0e77e076```
